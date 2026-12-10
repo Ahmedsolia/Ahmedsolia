@@ -1,6 +1,14 @@
-## Hi, I'm Ahmed Solia 👋
+<p align="center">
+  <img src="banner.svg" alt="Ahmed Solia — Data Scientist · AI & ML Engineer · Open to work & collaboration" width="100%">
+</p>
 
-Data scientist and CS senior at **E-JUST** (graduating 2027). I build ML that holds up
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=26&duration=3000&pause=1200&color=818CF8&center=true&vCenter=true&width=720&lines=Building+ML+that+holds+up+under+scrutiny;Federated+learning+%C2%B7+Privacy+%C2%B7+Deep+learning;First+author+%40+JAC-ECC+2026;Open+to+work+%26+collaboration" alt="Typing intro">
+</p>
+
+---
+
+Data Scientist and AI & ML Engineer, and a CS senior at **E-JUST** (graduating 2027). I build ML that holds up
 under scrutiny: multiple seeds, proper significance tests, and held-out data the model never saw.
 
 - 📄 First author: *Epileptic Seizure Detection in Imbalanced Scalp EEG*, accepted at **JAC-ECC 2026**
@@ -8,7 +16,11 @@ under scrutiny: multiple seeds, proper significance tests, and held-out data the
 - 💊 End-to-end sales analytics pipeline with forecasting, anomaly detection and a Streamlit dashboard
 - 🎙️ Arabic speech recognition with fine-tuned Whisper (10.1% WER)
 
-💼 Open to data science & ML internships
+## 🤝 Open to Work & Collaboration
+
+I'm open to **any work or collaboration**: internships, full-time or part-time roles, freelance projects,
+research papers, or open-source work in data science, AI and machine learning.
+If you have an idea or an opportunity, feel free to reach out!
 
 ## Socials
 
