@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=26&duration=3000&pause=1200&color=818CF8&center=true&vCenter=true&width=720&lines=Building+ML+that+holds+up+under+scrutiny;Federated+learning+%C2%B7+Privacy+%C2%B7+Deep+learning;First+author+%40+JAC-ECC+2026;Open+to+work+%26+collaboration" alt="Typing intro">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=26&duration=3000&pause=1200&color=818CF8&center=true&vCenter=true&width=760&lines=Building+ML+that+holds+up+under+scrutiny;Turning+messy+sales+data+into+decisions;Entity+resolution+on+Arabic+business+data;Demand+forecasting+%26+anomaly+detection;From+raw+data+to+dashboards+%26+reports;Federated+learning+%C2%B7+Privacy+%C2%B7+Deep+learning;First+author+%40+JAC-ECC+2026;Open+to+work+%26+collaboration" alt="Typing intro">
 </p>
 
 ---
