@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="280" viewBox="0 0 1060 280" role="img" aria-label="Ahmed Solia — Data Scientist · AI &amp; ML Engineer · Open to work &amp; collaboration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1222"/>
+      <stop offset="1" stop-color="#131a36"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#ffffff" stroke-opacity="0.035"/>
+    </pattern>
+    <radialGradient id="glowA" cx="0.83" cy="0.45" r="0.42">
+      <stop offset="0" stop-color="#6366f1" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#6366f1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0.97" cy="1" r="0.35">
+      <stop offset="0" stop-color="#d946ef" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#d946ef" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="curve" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="0.55" stop-color="#818cf8"/>
+      <stop offset="1" stop-color="#e879f9"/>
+    </linearGradient>
+    <clipPath id="card"><rect width="1060" height="280" rx="18"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1060" height="280" fill="url(#bg)"/>
+    <rect width="1060" height="280" fill="url(#grid)"/>
+    <rect width="1060" height="280" fill="url(#glowA)"/>
+    <rect width="1060" height="280" fill="url(#glowB)"/>
+
+    <!-- Intro text -->
+    <text x="64" y="76" fill="#a5b4fc" font-family="Consolas, 'JetBrains Mono', Menlo, monospace" font-size="15" font-weight="700">&gt;_ hello world, I'm</text>
+    <text x="62" y="142" fill="#f8fafc" font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="64" font-weight="800" letter-spacing="-1.5">Ahmed Solia</text>
+    <text x="64" y="184" fill="#94a3b8" font-family="Consolas, 'JetBrains Mono', Menlo, monospace" font-size="19">Data Scientist · AI &amp; ML Engineer</text>
+
+    <!-- Open to work pill -->
+    <rect x="452" y="164" width="238" height="28" rx="14" fill="#10b981" fill-opacity="0.12" stroke="#34d399" stroke-opacity="0.55"/>
+    <circle cx="470" cy="178" r="4" fill="#34d399">
+      <animate attributeName="fill-opacity" values="1;0.35;1" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="482" y="183" fill="#6ee7b7" font-family="Consolas, 'JetBrains Mono', Menlo, monospace" font-size="13" font-weight="700">Open to work &amp; collaboration</text>
+
+    <!-- Training loss converging -->
+    <path d="M64 210 L110 224 L150 218 L195 234 L240 229 L290 241 L340 238 L395 247 L450 245 L510 250 L570 249 L640 252"
+          fill="none" stroke="url(#curve)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"
+          pathLength="1" stroke-dasharray="1" stroke-dashoffset="1">
+      <animate attributeName="stroke-dashoffset" from="1" to="0" dur="2.8s" begin="0.2s" fill="freeze"/>
+    </path>
+    <text x="652" y="256" fill="#64748b" font-family="Consolas, 'JetBrains Mono', Menlo, monospace" font-size="12">loss ↓</text>
+
+    <!-- Federated topology: clients send updates to a private aggregator -->
+    <ellipse cx="880" cy="140" rx="120" ry="95" fill="none" stroke="#818cf8" stroke-opacity="0.14" stroke-dasharray="3 6"/>
+
+    <g stroke="#818cf8" stroke-opacity="0.38" stroke-width="1.2">
+      <line x1="940" y1="58" x2="880" y2="140"/>
+      <line x1="820" y1="58" x2="880" y2="140"/>
+      <line x1="760" y1="140" x2="880" y2="140"/>
+      <line x1="820" y1="222" x2="880" y2="140"/>
+      <line x1="940" y1="222" x2="880" y2="140"/>
+      <line x1="1000" y1="140" x2="880" y2="140" stroke-dasharray="4 5"/>
+    </g>
+
+    <!-- Model updates flowing in -->
+    <g fill="#67e8f9">
+      <circle r="3"><animateMotion dur="2.4s" begin="0s" repeatCount="indefinite" path="M940 58 L880 140"/></circle>
+      <circle r="3"><animateMotion dur="2.4s" begin="0.4s" repeatCount="indefinite" path="M820 58 L880 140"/></circle>
+      <circle r="3"><animateMotion dur="2.4s" begin="0.8s" repeatCount="indefinite" path="M760 140 L880 140"/></circle>
+      <circle r="3"><animateMotion dur="2.4s" begin="1.2s" repeatCount="indefinite" path="M820 222 L880 140"/></circle>
+      <circle r="3"><animateMotion dur="2.4s" begin="1.6s" repeatCount="indefinite" path="M940 222 L880 140"/></circle>
+    </g>
+    <!-- Global model going out to the unseen client -->
+    <circle r="3" fill="#f0abfc"><animateMotion dur="2.4s" begin="1s" repeatCount="indefinite" path="M880 140 L1000 140"/></circle>
+
+    <!-- Clients -->
+    <circle cx="940" cy="58" r="8" fill="#22d3ee"/>
+    <circle cx="820" cy="58" r="8" fill="#a78bfa"/>
+    <circle cx="760" cy="140" r="8" fill="#e879f9"/>
+    <circle cx="820" cy="222" r="8" fill="#22d3ee"/>
+    <circle cx="940" cy="222" r="8" fill="#a78bfa"/>
+    <circle cx="1000" cy="140" r="8" fill="none" stroke="#f0abfc" stroke-width="2" stroke-dasharray="3 3"/>
+
+    <!-- Aggregator with privacy lock -->
+    <circle cx="880" cy="140" r="28" fill="none" stroke="#818cf8" stroke-width="1.5">
+      <animate attributeName="r" values="26;38" dur="2.4s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-opacity" values="0.6;0" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="880" cy="140" r="20" fill="#6366f1"/>
+    <path d="M875 139 v-4 a5 5 0 0 1 10 0 v4" fill="none" stroke="#ffffff" stroke-width="2"/>
+    <rect x="872" y="139" width="16" height="11" rx="2" fill="#ffffff"/>
+  </g>
+</svg>
